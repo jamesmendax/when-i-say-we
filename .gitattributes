@@ -1,0 +1,5 @@
+# Preserve the exact bytes of the checked release, including the subtitle file.
+* -text
+*.jpg binary
+*.mp4 binary
+*.flac binary

@@ -1,0 +1,22 @@
+# Only the credited motion sources belong in the repository.
+/lib/
+/scratch/
+/screening/*
+!/screening/Essay.zh-CN.srt
+!/screening/Question.jpg
+*.mp4
+!/assets/motion/*.mp4
+*.zip
+*.wav
+*.dll
+*.exe
+*.pdb
+*.pyc
+__pycache__/
+.venv/
+.vscode/
+.idea/
+.env
+.env.*
+.DS_Store
+Thumbs.db
